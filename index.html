@@ -122,7 +122,7 @@ footer{text-align:left}
 <header class="topbar"><div class="topbar-in">
   <img src="logo.svg" alt="" width="52" height="52">
   <div><div class="brand">Veri<span>dict</span></div><div class="tagline">Document verification · US staffing</div></div>
-  <nav class="nav"><a href="#how">How it works</a><a href="#trust">Trust</a><a href="#faq">FAQ</a><a class="cta" href="mailto:elugam.labs@gmail.com?subject=Veridict%20access">Request access</a></nav>
+  <nav class="nav"><a href="#how">How it works</a><a href="#trust">Trust</a><a href="#proofs">Proofs</a><a href="#faq">FAQ</a><a class="cta" href="mailto:elugam.labs@gmail.com?subject=Veridict%20access">Request access</a></nav>
 </div></header>
 <main class="wrap">
 <section class="hero">
@@ -147,7 +147,7 @@ footer{text-align:left}
   <div><b>28</b><span>document types — passport to LCA</span></div>
   <div><b>4 traces</b><span>file, pixels, barcode, government record</span></div>
   <div><b>0 uploads</b><span>documents never leave your device</span></div>
-  <div><b>119 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
+  <div><b>120 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
 </div>
 <section class="section" id="how">
   <p class="eyebrow">How it works</p><h2>How a check runs</h2>
@@ -167,7 +167,7 @@ footer{text-align:left}
   </div>
   <div class="split" style="margin-top:12px">
     <div><h2>The packet you send</h2><p class="lede">Short, masked, basis-filtered packet: verdict, key dates, checks done, limits, checker, vendor, version and a SHA-256 integrity hash that matches your audit log. Integrity evidence — not a signature, not a government guarantee.</p></div>
-    <div class="packet-pv" aria-label="Illustrative client packet">
+    <div class="packet-pv" aria-label="Made-up examples (Illustrative) client packet">
       <div class="pp-head"><b>Veridict packet</b><span class="pill">HOLD</span></div>
       <table>
         <tr><td>Basis</td><td><b>Work visa · H-1B</b></td></tr>
@@ -180,6 +180,28 @@ footer{text-align:left}
     </div>
   </div>
 </section>
+<section class="section" id="proofs">
+  <p class="eyebrow">Proofs</p>
+  <h2>See the proof yourself</h2>
+  <p class="lede">Four sample packets made by the real tool from made-up cases. No real person or company. Each packet has a hash (a fingerprint). The full fingerprints are in PROOFS.md — check one yourself and compare.</p>
+  <div class="packet-pv" aria-label="Made-up examples (Illustrative) evidence packets">
+    <div class="pp-head"><b>Sample packets</b><span>Made-up examples (Illustrative)</span></div>
+    <table>
+      <tr><td><b>Case</b></td><td><b>Verdict</b></td><td><b>Fingerprint (first 16)</b></td></tr>
+        <tr><td><a href="proofs/clean-report.md">Clean H-1B pack</a></td><td><b>READY</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">a4657e7b2314ae79…</td></tr>
+        <tr><td><a href="proofs/edited-report.md">Edited I-94 (submitted 2028 vs fresh CBP 2026)</a></td><td><b>HOLD</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">f920928551998e25…</td></tr>
+        <tr><td><a href="proofs/green-card-report.md">Green Card basis</a></td><td><b>READY</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">c8ee0fbe846afe42…</td></tr>
+        <tr><td><a href="proofs/us-citizen-report.md">US citizen basis</a></td><td><b>READY</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">50388563e4aae7c8…</td></tr>
+    </table>
+    <p class="small">Edited date = HOLD. Missing documents never = READY. The packet text is the real record; pictures from the same samples may show an older design.</p>
+  </div>
+  <div class="grid3">
+    <div class="feat"><span class="tag">Tests</span><h3>120 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
+    <div class="feat"><span class="tag">Governance</span><h3>30-role review, problems kept open</h3><p>Sequential CEO-to-Chief-of-Staff review recorded with honest blockers: browser OCR limits, no enterprise controls or SLA, counsel review before company-wide use.</p></div>
+    <div class="feat"><span class="tag">Hashes</span><h3>File fingerprints</h3><p>Full packet fingerprints are in <a href="PROOFS.md">PROOFS.md</a>. If fingerprints match, the file has not changed since the record was made. That is proof of no change — not a signature.</p></div>
+  </div>
+</section>
+
 <section class="section">
   <p class="eyebrow">Honest limits</p><h2>What Veridict cannot do</h2>
   <div class="grid3">
