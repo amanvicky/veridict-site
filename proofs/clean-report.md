@@ -5,7 +5,7 @@ Candidate: Anna Maria Eriksson
 Basis: work-visa · H-1B
 Work authorization: Employer-specific status — authorized only for the petitioner/employer on the approval, until the admit-until / petition date
 Checked by: Sample checker · Vendor: Sample vendor · Checked at: 2026-12-31
-Veridict v3.0.1 · Rules reviewed 2026-12-31
+Veridict v3.0.2 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification for this submission.
 
 ## Documents received
@@ -79,6 +79,6 @@ Recruiter attestation: documents were received for verification for this submiss
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: 148311ced0fe2a840bade94aafc0c6c5c0a1a648f460548bcfa3704717ecfd92
+Packet SHA-256: 237e73deab01625a1b3953c4a48c4f4ea38972beec0c0f87053cac2981b681df
 Recorded by: Sample checker (Sample vendor), 2026-12-31. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
 

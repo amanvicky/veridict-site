@@ -5,7 +5,7 @@ Candidate: Ravi Kumar
 Basis: work-visa · H-1B
 Work authorization: Employer-specific status — authorized only for the petitioner/employer on the approval, until the admit-until / petition date
 Checked by: Sample checker · Vendor: Sample vendor · Checked at: 2026-12-31
-Veridict v3.0.1 · Rules reviewed 2026-12-31
+Veridict v3.0.2 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification for this submission.
 
 ## Documents received
@@ -90,6 +90,6 @@ Recruiter attestation: documents were received for verification for this submiss
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: b8beefff25aa3768a46979ca868c00a2fd798814bcd2d9f92d0c6b6431274f55
+Packet SHA-256: e9137e374c7f41483fc1eb24f983fa9860597c17babfffc7440233a2d5b5d8ac
 Recorded by: Sample checker (Sample vendor), 2026-12-31. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
 
