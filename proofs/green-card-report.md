@@ -5,7 +5,7 @@ Candidate: Ravi Kumar
 Basis: green-card
 Work authorization: Lawful permanent resident — authorized to work for any employer; status does not expire with the card
 Checked by: Sample checker · Vendor: Sample vendor · Checked at: 2026-12-31
-Veridict v3.0.2 · Rules reviewed 2026-12-31
+Veridict v3.1.0 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification for this submission.
 
 ## Documents received
@@ -60,6 +60,5 @@ Recruiter attestation: documents were received for verification for this submiss
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: 0a0232d6c01f96934b96b8656e7482485e0472269b09acee53a53ba6c31e9068
+Packet SHA-256: c0d4668c7a01351644d08321d90b1805037ef8c74b71f3a19fd5917b09750d29
 Recorded by: Sample checker (Sample vendor), 2026-12-31. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
-

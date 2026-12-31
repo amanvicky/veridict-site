@@ -5,7 +5,7 @@ Candidate: Jane Smith
 Basis: us-citizen
 Work authorization: US citizen — authorized to work for any employer; citizenship does not expire
 Checked by: Sample checker · Vendor: Sample vendor · Checked at: 2026-12-31
-Veridict v3.0.2 · Rules reviewed 2026-12-31
+Veridict v3.1.0 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification for this submission.
 
 ## Documents received
@@ -54,6 +54,5 @@ Recruiter attestation: documents were received for verification for this submiss
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: 43d397b7f7beebf75f7bbd514b16af29a3a97b93f53452cb0f86b88158b699e7
+Packet SHA-256: 0edc52b0a65dd67df7968407ff67a67a5c13ec35201a84f5af0fb750434ee403
 Recorded by: Sample checker (Sample vendor), 2026-12-31. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
-
