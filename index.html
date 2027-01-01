@@ -87,7 +87,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   </div>
   <div class="preview" aria-label="Illustrative verdict">
     <div class="pv-head"><span>Illustrative verdict</span><span>H-1B pack</span></div>
-    <div class="pv-verdict"><b>FINAL CONCLUSION: WRONG — do not submit</b><small>A material problem was found. Resolve every hold item, then re-run.</small></div>
+    <div class="pv-verdict"><b>FINAL CONCLUSION: WRONG — verification failed</b><small>A material problem was found. Resolve every hold item, then re-run.</small></div>
     <div class="pv-counts"><span class="h">2 hold</span><span class="r">4 review</span><span class="o">11 passed</span></div>
     <div class="pv-reason"><b>!</b> Submitted I-94 admit-until <b>2028</b> — fresh CBP record <b>2026</b>.</div>
     <div class="pv-reason"><b>!</b> PDF editor trace found. Ask for the original file.</div>
@@ -98,7 +98,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <div><b>28</b><span>document types — passport to LCA</span></div>
   <div><b>4 traces</b><span>file, pixels, barcode, government record</span></div>
   <div><b>0 uploads</b><span>documents never leave your device</span></div>
-  <div><b>148 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
+  <div><b>149 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
 </div>
 <section class="section" id="how">
   <p class="eyebrow">How it works</p><h2>Drop files → live process → Real/Fake → report.</h2>
@@ -147,7 +147,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
     <p class="small">Edited date = HOLD. Missing documents never = READY. The packet text is the real record; pictures from the same samples may show an older design.</p>
   </div>
   <div class="grid3">
-    <div class="feat"><span class="tag">Tests</span><h3>148 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
+    <div class="feat"><span class="tag">Tests</span><h3>149 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
     <div class="feat"><span class="tag">Governance</span><h3>30-role review, problems kept open</h3><p>Sequential CEO-to-Chief-of-Staff review recorded with honest blockers: browser OCR limits, no enterprise controls or SLA, counsel review before company-wide use.</p></div>
     <div class="feat"><span class="tag">Hashes</span><h3>File fingerprints</h3><p>Full packet fingerprints are in <a href="PROOFS.md">PROOFS.md</a>. If fingerprints match, the file has not changed since the record was made. That is proof of no change — not a signature.</p></div>
   </div>
@@ -157,7 +157,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <p class="eyebrow">Evidence standard</p><h2>How the conclusion is reached</h2>
   <div class="grid3">
     <div class="feat"><h3>Government evidence decides</h3><p>The conclusion follows the documents plus the official-site evidence recorded with them.</p></div>
-    <div class="feat"><h3>Submission-readiness</h3><p>Submission-readiness only. Not Form I-9, E-Verify, a background check, or legal advice.</p></div>
+    <div class="feat"><h3>Document verification</h3><p>Document verification only. Not Form I-9, E-Verify, a background check, or legal advice.</p></div>
     <div class="feat"><h3>Reading scans</h3><p>Scans are read on this device by a bundled OCR engine (loaded from the app site on first use, then cached offline) — no document is uploaded to read it. Poor scans can still misread, so fields are shown for verification and never guessed.</p></div>
   </div>
 </section>
