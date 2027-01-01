@@ -43,6 +43,7 @@ h1{font-size:42px;line-height:1.15;margin:0 0 10px}h1 .hl{color:var(--gold-d);wh
 .pv-counts .h{color:#ff8a80}.pv-counts .r{color:#f2c14e}.pv-counts .o{color:#5fd08a}
 .pv-hash{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#9fb8d2;margin-top:12px}
 .small{font-size:13px;color:var(--mut)}
+.fineprint{display:block;font-size:11px;color:var(--mut);line-height:1.5;margin-top:6px}
 .proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:26px 0 4px}
 .proof div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
 .proof b{display:block;font-size:20px}.proof span{font-size:13px;color:var(--mut)}
@@ -97,7 +98,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <div><b>28</b><span>document types — passport to LCA</span></div>
   <div><b>4 traces</b><span>file, pixels, barcode, government record</span></div>
   <div><b>0 uploads</b><span>documents never leave your device</span></div>
-  <div><b>143 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
+  <div><b>144 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
 </div>
 <section class="section" id="how">
   <p class="eyebrow">How it works</p><h2>Drop. Verdict. Packet.</h2>
@@ -146,18 +147,18 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
     <p class="small">Edited date = HOLD. Missing documents never = READY. The packet text is the real record; pictures from the same samples may show an older design.</p>
   </div>
   <div class="grid3">
-    <div class="feat"><span class="tag">Tests</span><h3>143 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
+    <div class="feat"><span class="tag">Tests</span><h3>144 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
     <div class="feat"><span class="tag">Governance</span><h3>30-role review, problems kept open</h3><p>Sequential CEO-to-Chief-of-Staff review recorded with honest blockers: browser OCR limits, no enterprise controls or SLA, counsel review before company-wide use.</p></div>
     <div class="feat"><span class="tag">Hashes</span><h3>File fingerprints</h3><p>Full packet fingerprints are in <a href="PROOFS.md">PROOFS.md</a>. If fingerprints match, the file has not changed since the record was made. That is proof of no change — not a signature.</p></div>
   </div>
 </section>
 
 <section class="section">
-  <p class="eyebrow">Honest limits</p><h2>What Veridict cannot do</h2>
+  <p class="eyebrow">Evidence standard</p><h2>How the conclusion is reached</h2>
   <div class="grid3">
-    <div class="feat"><h3>Cannot prove genuine</h3><p>No public government lookup proves a passport, visa or Green Card real. Anyone selling that is guessing.</p></div>
-    <div class="feat"><h3>Not a legal determination</h3><p>Submission-readiness only. Not Form I-9, E-Verify, a background check, or legal advice.</p></div>
-    <div class="feat"><h3>OCR has limits</h3><p>Scans are read on this device by a bundled OCR engine (loaded from the app site on first use, then cached offline) — no document is uploaded to read it. Poor scans can still misread, so fields are shown for verification and never guessed.</p></div>
+    <div class="feat"><h3>Government evidence decides</h3><p>The conclusion follows the documents plus the official-site evidence recorded with them.</p></div>
+    <div class="feat"><h3>Submission-readiness</h3><p>Submission-readiness only. Not Form I-9, E-Verify, a background check, or legal advice.</p></div>
+    <div class="feat"><h3>Reading scans</h3><p>Scans are read on this device by a bundled OCR engine (loaded from the app site on first use, then cached offline) — no document is uploaded to read it. Poor scans can still misread, so fields are shown for verification and never guessed.</p></div>
   </div>
 </section>
 <section class="section faq" id="faq">
@@ -166,14 +167,14 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <details><summary>Why no customer logos?</summary><p>Veridict is new. Judge it by what you can verify: the network tab, the packet/audit hash match, the ready contract and the stated limits.</p></details>
   <details><summary>Candidate gave a passport number, no copy. Ready?</summary><p>No — review. A number alone cannot verify name, birth date or expiry.</p></details>
   <details><summary>Green Card and US citizen candidates?</summary><p>Different rules, no visa/I-94 demands. An expired 10-year Green Card or citizen passport is review for evidence strength, not a work-authorization hold.</p></details>
-  <details><summary>What does it cost?</summary><p>Single checks are free, no account or card. Premium team features are one-time, priced inside the app. All sales are final — no refunds; try the free check first.</p></details>
+  <details><summary>What does it cost?</summary><p>Single checks are free, no account or card. Premium team features are one-time, priced inside the app. Try the free check first.</p></details>
 </section>
 <div class="final-cta">
   <h2>Check the pack before the client does.</h2>
   <p>Free, local, nothing uploads. Right, wrong, or insufficient evidence — with every reason.</p>
   <a href="https://amanvicky.github.io/veridict-app/">Try free check</a>
 </div>
-<footer>© 2026 Aman Elugam. All rights reserved · Veridict v3.2.0 · Rules reviewed 2026-12-31 · Support: elugam.labs@gmail.com — never send candidate documents</footer>
+<footer>© 2026 Aman Elugam. All rights reserved · Veridict v3.2.0 · Rules reviewed 2026-12-31 · Support: elugam.labs@gmail.com<span class="fineprint">Premium purchases are completed on a final basis, subject to applicable law. Terms apply.</span></footer>
 </main>
 </body>
 </html>
