@@ -79,8 +79,8 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
 <section class="hero">
   <div>
     <p class="eyebrow">Candidate document check · US staffing</p>
-    <h1>Drop files. Watch it verify.<br>Get Real, Fake, or Not proven yet.</h1>
-    <p class="sub">Tick one attestation, drop the candidate files — the process starts itself and you watch each stage live: reading, forensics, cross-checks, government evidence. One direct answer, then one report for the client. Nothing uploads.</p>
+    <h1>Drop files. Watch it verify.<br>Get a Submission Readiness Packet.</h1>
+    <p class="sub">Tick one attestation, drop the candidate files — the process starts itself and you watch each stage live: reading, forensics, cross-checks, government evidence. One direct answer — ready, review, or NOT PROVEN YET with every reason — then one Submission Readiness Packet (verdict, missing documents, redaction checklist) for the client file, so weak packs are caught before submission, not rejected by the client after it. Nothing uploads.</p>
     <div class="cta-row"><a class="cta-main" href="https://amanvicky.github.io/veridict-app/">Try free check</a><a class="cta-ghost" href="#how">See how it works</a></div>
     <div class="trust-line"><span><b>Nothing uploads</b> — read on your device</span><span><b>No account</b></span><span><b>First 5 checks free</b> · full verification · no card</span><span>Work visa · Green Card · US citizen</span></div>
     <p class="sub" style="font-size:14px">No installation, no filling. Open the checker, drop up to 25 files in one go — everything else is automatic — get one verdict.</p>
@@ -98,14 +98,14 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <div><b>28</b><span>document types — passport to LCA</span></div>
   <div><b>4 traces</b><span>file, pixels, barcode, government record</span></div>
   <div><b>0 uploads</b><span>documents never leave your device</span></div>
-  <div><b>161 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
+  <div><b>162 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
 </div>
 <section class="section" id="how">
   <p class="eyebrow">How it works</p><h2>Drop files → live process → Real/Fake → report.</h2>
   <div class="grid3">
     <div class="feat"><h3>1 · Drop the pack</h3><p>Passport, visa, I-94, I-797, EAD, Green Card, state ID, resume — classified and read on your device. Every field fills itself from the documents; typing exists only to correct a misread scan, and fields are never guessed.</p></div>
     <div class="feat"><h3>2 · Watch it verify, get Real or Fake</h3><p>Each stage runs live in front of you, then one direct answer: Real, Fake/Wrong, or Not proven yet — every reason in order. Incomplete packs never go ready. A passport number without the copy stays review.</p></div>
-    <div class="feat"><h3>3 · Download the report</h3><p>Masked client packet with checker, vendor, date and SHA-256 hash. The audit log stays with your company; matching hashes prove the packet is unchanged.</p></div>
+    <div class="feat"><h3>3 · Download the Submission Readiness Packet</h3><p>Masked packet: verdict and reasons, missing documents, redaction checklist, checker, vendor, date and SHA-256 hash. The audit log stays with your company; matching hashes prove the packet is unchanged.</p></div>
   </div>
 </section>
 <section class="section" id="trust">
@@ -114,12 +114,12 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <div class="grid3">
     <div class="feat"><span class="tag">Privacy</span><h3>Check the network tab</h3><p>No document leaves your device. No third-party scripts, analytics, account or server. Only your options and checker/vendor names persist in your browser; candidate documents and verdicts are never stored.</p></div>
     <div class="feat"><span class="tag">Evidence</span><h3>Flags are signals</h3><p>Editor traces are flagged <b>!</b> for review, never proof of a fake. Hold requires material disagreement — barcode vs print, submitted vs fresh government record, expired or denied status.</p></div>
-    <div class="feat"><span class="tag">Sources</span><h3>Official routes only</h3><p>Fresh evidence from CBP I-94, USCIS case status and CEAC. Optional Gov Helper extension autofills the official form from your pack — you only solve the CAPTCHA and submit. No scraping, no captcha solving, no logging in as the candidate. E-Verify stays after hire.</p></div>
+    <div class="feat"><span class="tag">Sources</span><h3>Official routes only</h3><p>Fresh evidence from CBP I-94, USCIS case status and CEAC. Veridict copies each value in form order and opens the exact official form; you paste, solve the CAPTCHA and submit, then paste the result back. No scraping, no captcha solving, no logging in as the candidate. E-Verify stays after hire.</p></div>
   </div>
   <div class="split" style="margin-top:12px">
-    <div><h2>The packet you send</h2><p class="lede">Short, masked, basis-filtered packet: verdict, key dates, checks done, limits, checker, vendor, version and a SHA-256 integrity hash that matches your audit log. Integrity evidence — not a signature, not a government guarantee.</p></div>
+    <div><h2>The Submission Readiness Packet you send</h2><p class="lede">Short, masked, basis-filtered packet: verdict, key dates, checks done, limits, checker, vendor, version and a SHA-256 integrity hash that matches your audit log. Integrity evidence — not a signature, not a government guarantee.</p></div>
     <div class="packet-pv" aria-label="Made-up examples (Illustrative) client packet">
-      <div class="pp-head"><b>Veridict packet</b><span class="pill">HOLD</span></div>
+      <div class="pp-head"><b>Submission Readiness Packet</b><span class="pill">HOLD</span></div>
       <table>
         <tr><td>Basis</td><td><b>Work visa · H-1B</b></td></tr>
         <tr><td>Submitted admit-until</td><td>2028-09-30</td></tr>
@@ -147,7 +147,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
     <p class="small">Edited date = HOLD. Missing documents never = READY. The packet text is the real record; pictures from the same samples may show an older design.</p>
   </div>
   <div class="grid3">
-    <div class="feat"><span class="tag">Tests</span><h3>161 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
+    <div class="feat"><span class="tag">Tests</span><h3>162 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
     <div class="feat"><span class="tag">Governance</span><h3>30-role review, problems kept open</h3><p>Sequential CEO-to-Chief-of-Staff review recorded with honest blockers: browser OCR limits, no enterprise controls or SLA, counsel review before company-wide use.</p></div>
     <div class="feat"><span class="tag">Hashes</span><h3>File fingerprints</h3><p>Full packet fingerprints are in <a href="PROOFS.md">PROOFS.md</a>. If fingerprints match, the file has not changed since the record was made. That is proof of no change — not a signature.</p></div>
   </div>
@@ -167,7 +167,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <details><summary>Why no customer logos?</summary><p>Veridict is new. Judge it by what you can verify: the network tab, the packet/audit hash match, the ready contract and the stated limits.</p></details>
   <details><summary>Candidate gave a passport number, no copy. Ready?</summary><p>No — review. A number alone cannot verify name, birth date or expiry.</p></details>
   <details><summary>Green Card and US citizen candidates?</summary><p>Different rules, no visa/I-94 demands. An expired 10-year Green Card or citizen passport is review for evidence strength, not a work-authorization hold.</p></details>
-  <details><summary>What does it cost?</summary><p>Your first 5 candidate checks are free in full, no account or card. After that, premium unlocks unlimited verification plus team outputs — saved history, expiry alerts, exports, PDF packet, audit log and batch — one-time; price stays hidden until you reach the free limit, or open Pricing in the app to buy directly.</p></details>
+  <details><summary>What does it cost?</summary><p>Your first 5 candidate checks are free in full, no account or card. After that, premium unlocks unlimited verification plus the PDF Submission Readiness Packet, audit log, saved history, expiry alerts, exports and batch for one recruiter seat — one-time; each additional recruiter needs their own licence (no shared team workspace); price stays hidden until you reach the free limit, or open Pricing in the app to buy directly.</p></details>
 </section>
 <div class="final-cta">
   <h2>Check the pack before the client does.</h2>
