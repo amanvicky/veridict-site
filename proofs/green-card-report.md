@@ -9,7 +9,7 @@ Candidate: Ravi Kumar
 Basis: green-card
 Work authorization: Lawful permanent resident — authorized to work for any employer; status does not expire with the card
 Checked by: — · Vendor: — · Checked at: 2026-12-31
-Veridict v4.1.0 · Rules reviewed 2026-12-31
+Veridict v4.1.1 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Missing · USCIS case status = Missing · CEAC visa status = Missing
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
@@ -139,5 +139,5 @@ Unconfirmed:
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: e3d3c5982023feee977e09214b774481c6f5a89d027932c09e9dbd558f806f7d
-Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, app v4.1.0 and cache veridict-v54-4.1.0. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
+Packet SHA-256: 620ff6a1e7fbec895cfb7410179f81957221e811a7d0f449851cda4c69fd957d
+Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, app v4.1.1 and cache veridict-v55-4.1.1. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
