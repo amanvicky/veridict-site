@@ -98,7 +98,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <div><b>28</b><span>document types — passport to LCA</span></div>
   <div><b>4 traces</b><span>file, pixels, barcode, government record</span></div>
   <div><b>0 uploads</b><span>documents never leave your device</span></div>
-  <div><b>153 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
+  <div><b>154 tests</b><span>false-ready and false-hold regressions, run per release</span></div>
 </div>
 <section class="section" id="how">
   <p class="eyebrow">How it works</p><h2>Drop files → live process → Real/Fake → report.</h2>
@@ -114,7 +114,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
   <div class="grid3">
     <div class="feat"><span class="tag">Privacy</span><h3>Check the network tab</h3><p>No document leaves your device. No third-party scripts, analytics, account or server. Only your options and checker/vendor names persist in your browser; candidate documents and verdicts are never stored.</p></div>
     <div class="feat"><span class="tag">Evidence</span><h3>Flags are signals</h3><p>Editor traces are flagged <b>!</b> for review, never proof of a fake. Hold requires material disagreement — barcode vs print, submitted vs fresh government record, expired or denied status.</p></div>
-    <div class="feat"><span class="tag">Sources</span><h3>Official routes only</h3><p>Fresh evidence from CBP I-94, USCIS case status and CEAC. No scraping, no captcha solving, no logging in as the candidate. E-Verify stays after hire.</p></div>
+    <div class="feat"><span class="tag">Sources</span><h3>Official routes only</h3><p>Fresh evidence from CBP I-94, USCIS case status and CEAC. Optional Gov Helper extension autofills the official form from your pack — you only solve the CAPTCHA and submit. No scraping, no captcha solving, no logging in as the candidate. E-Verify stays after hire.</p></div>
   </div>
   <div class="split" style="margin-top:12px">
     <div><h2>The packet you send</h2><p class="lede">Short, masked, basis-filtered packet: verdict, key dates, checks done, limits, checker, vendor, version and a SHA-256 integrity hash that matches your audit log. Integrity evidence — not a signature, not a government guarantee.</p></div>
@@ -147,7 +147,7 @@ a{color:var(--navy2)}@media(prefers-color-scheme:dark){a{color:#8fc7ff}}
     <p class="small">Edited date = HOLD. Missing documents never = READY. The packet text is the real record; pictures from the same samples may show an older design.</p>
   </div>
   <div class="grid3">
-    <div class="feat"><span class="tag">Tests</span><h3>153 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
+    <div class="feat"><span class="tag">Tests</span><h3>154 tests</h3><p>Run before every release. They check the tool does not say READY when it should not, does not block good packs, and packet and audit fingerprints match. Passing is good proof for those cases — not a safety certificate.</p></div>
     <div class="feat"><span class="tag">Governance</span><h3>30-role review, problems kept open</h3><p>Sequential CEO-to-Chief-of-Staff review recorded with honest blockers: browser OCR limits, no enterprise controls or SLA, counsel review before company-wide use.</p></div>
     <div class="feat"><span class="tag">Hashes</span><h3>File fingerprints</h3><p>Full packet fingerprints are in <a href="PROOFS.md">PROOFS.md</a>. If fingerprints match, the file has not changed since the record was made. That is proof of no change — not a signature.</p></div>
   </div>
