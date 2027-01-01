@@ -2,13 +2,17 @@
 
 FINAL CONCLUSION: RIGHT — documents verified
 Documents agree with each other and the required government evidence matches. (Verification conclusion from the evidence checked, not a government guarantee.)
+Binary verdict: LEGIT — All document checks and required government diffs pass.
 Verdict: READY — document verification only, not a legal determination or a decision for you
+Internal gatekeeper check (single operator): candidate consent via call/email before internal submission to manager.
 Candidate: Jane Smith
 Basis: us-citizen
 Work authorization: US citizen — authorized to work for any employer; citizenship does not expire
 Checked by: — · Vendor: — · Checked at: 2026-12-31
-Veridict v4.0.0 · Rules reviewed 2026-12-31
+Veridict v4.1.0 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
+Government evidence sources: CBP I-94 fresh record = Missing · USCIS case status = Missing · CEAC visa status = Missing
+Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
 
 ## Documents received
 - Fields entered manually; no files classified
@@ -125,5 +129,5 @@ Unconfirmed:
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: a56a1ea362aff2b0db85267d908dcbba1a8bc4002f93d25b7dfe813be3092560
-Recorded by: — (—), 2026-12-31. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
+Packet SHA-256: 1d2cabf53aab0ea7022e8b9f8e624b2206905d3f2ca11d2110a7bab222916207
+Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, app v4.1.0 and cache veridict-v54-4.1.0. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
