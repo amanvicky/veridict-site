@@ -10,7 +10,7 @@ Basis: work-visa · H1B
 Work authorization: Employer-specific status — authorized only for the petitioner/employer on the approval, until the admit-until / petition date
 Checked by: — · Vendor: — · Checked at: 2026-12-31
 Free check — no license
-Veridict v4.2.0 · Rules reviewed 2026-12-31
+Veridict v4.2.1 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Fresh Import (CBP/CEAC) · USCIS case status = Fresh Import (CBP/CEAC) · CEAC visa status = Fresh Import (CBP/CEAC)
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
@@ -46,7 +46,7 @@ Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
 - [DONE] Status, class + dates — Class, validity, admit-until and assignment coverage judged against today.
 - [DONE] Document chain + missing — Every identifier generates its next check; missing documents get alternatives.
 - [DONE] Government evidence — 2/2 official checks complete (CBP / USCIS / CEAC).
-- [DONE] Final conclusion — FINAL CONCLUSION: RIGHT — documents verified
+- [DONE] Final conclusion — LEGIT — All document checks and required government diffs pass.
 - [DONE] Submission Readiness Packet + audit — Report/packet generated from this check — keep it with the audit log and fresh official copies.
 - Next action: Verification complete. Download the report / audit log below.
 - Government sites require a human (CAPTCHA, no public CBP/CEAC API), so Veridict cannot log in or scrape them. Everything else — OCR, forensics, cross-checks, chain, comparison, conclusion, packet — is done by Veridict itself.
@@ -166,5 +166,5 @@ Unconfirmed:
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: a953c92bf7c31c92a5dc14296056c8208ab8f0cc40275e19bfc146b21a39200a
-Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.2.0 and cache veridict-v68-4.2.0. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
+Packet SHA-256: ca25245160d802ceeb2bc5f48cd52ad3c4a0e703357f49c19741fb72f6dcaaed
+Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.2.1 and cache veridict-v69-4.2.1. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.

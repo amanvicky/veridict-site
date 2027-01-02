@@ -11,7 +11,7 @@ Basis: work-visa · H1B
 Work authorization: Employer-specific status — authorized only for the petitioner/employer on the approval, until the admit-until / petition date
 Checked by: — · Vendor: — · Checked at: 2026-12-31
 Free check — no license
-Veridict v4.2.0 · Rules reviewed 2026-12-31
+Veridict v4.2.1 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Fresh Import (CBP/CEAC) · USCIS case status = Missing · CEAC visa status = Missing
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
@@ -44,8 +44,8 @@ Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
 - [DONE] Identity cross-check — Name, birth date, passport, MRZ and barcode compared across documents.
 - [FAILED] Status, class + dates — Class, validity, admit-until and assignment coverage judged against today.
 - [DONE] Document chain + missing — Every identifier generates its next check; missing documents get alternatives.
-- [FAILED] Government evidence — 1/2 official checks complete (CBP / USCIS / CEAC).
-- [FAILED] Final conclusion — FINAL CONCLUSION: WRONG — verification failed
+- [FAILED] Government evidence — Government record MISMATCHES the submitted copy — see Gate 3 diff.
+- [FAILED] Final conclusion — FAKE — Deterministic failure: Admit-until (submitted copy vs fresh CBP record) differs: "2028-09-30" vs "2026-09-30".
 - [DONE] Submission Readiness Packet + audit — Report/packet generated from this check — keep it with the audit log and fresh official copies.
 - Next action: Government evidence is adverse/mismatched — verification failed; resolve it with the original/fresh record, then re-run.
 - Government sites require a human (CAPTCHA, no public CBP/CEAC API), so Veridict cannot log in or scrape them. Everything else — OCR, forensics, cross-checks, chain, comparison, conclusion, packet — is done by Veridict itself.
@@ -181,5 +181,5 @@ Unconfirmed:
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: 4b703cfaf80186661d912488f8e37aed92d229f7f955c36b5212d91d27f27977
-Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.2.0 and cache veridict-v68-4.2.0. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
+Packet SHA-256: d5a19da98af9b6d313be2d6d5bb2b71513376f909af6feabbb190b52ce31543a
+Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.2.1 and cache veridict-v69-4.2.1. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.

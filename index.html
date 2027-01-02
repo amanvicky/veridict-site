@@ -7,9 +7,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="copyright" content="Copyright (c) 2026 Aman Elugam. All rights reserved.">
 <title>Veridict — know if the pack is real before the client asks</title>
-<meta name="description" content="Candidate document check for US staffing: drop the pack, watch it verify locally, get ready/review/hold with every reason. Nothing uploads. Illustrative case: submitted I-94 said 2028, fresh CBP record said 2026.">
+<meta name="description" content="Candidate document check for US staffing: drop the pack, watch it verify locally, get LEGIT, FAKE or GOV CHECK PENDING with every reason. Nothing uploads. Illustrative case: submitted I-94 said 2028, fresh CBP record said 2026.">
 <style>
-/* Veridict design system v4.2.0 — instrument ledger. One accent, hairlines, tabular telemetry. */
+/* Veridict design system v4.2.1 — instrument ledger. One accent, hairlines, tabular telemetry. */
 :root{
  --bg:#F6F7F9;--surface:#fff;--ink:#0e1620;--mut:#5b6774;--faint:#8a95a1;
  --line:#e1e6ec;--line2:#cdd5de;--accent:#0b6e63;--accent2:#084f47;--gold:#9a7b14;
@@ -352,12 +352,30 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:22px;color:v
 .trust-line{display:flex;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:16px}
 .trust-line span{border:1px solid var(--line2);border-radius:99px;padding:4px 12px}
 .trust-line b{color:var(--accent2)}
+
+/* v4.2.1 elevation: job flow dominant, calmer type, touch + focus */
+.skip-link{position:absolute;left:-9999px;top:0;background:inherit;color:var(--bg);padding:10px 16px;z-index:200;border-radius:0 0 10px 0}
+.skip-link:focus{left:0}
+button,.btn,.btn-link,summary{min-height:44px}
+summary{cursor:pointer;padding:6px 0}
+summary:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.binary-badge{font-size:clamp(30px,6vw,44px);letter-spacing:.01em;line-height:1.1;margin:10px 0 4px}
+.simple-verdict{font-size:16px;line-height:1.55}
+.verdict{font-size:15px;line-height:1.55}
+details.collapse{margin:14px 0}
+details.collapse>summary{font-size:19px;font-weight:680;letter-spacing:-.01em;list-style:none}
+details.collapse>summary::-webkit-details-marker{display:none}
+details.collapse>summary::after{content:" +";color:var(--accent);font-weight:700}
+details.collapse[open]>summary::after{content:" \2212"}
+.hero .sub{max-width:62ch}
+.card{scroll-margin-top:96px}
+@media(max-width:640px){.card{scroll-margin-top:132px}.binary-badge{font-size:32px}}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="topbar-in">
   <span class="wordmark">VERIDICT<i>.</i></span>
-  <span class="meta">v4.2.0 · v68</span>
+  <span class="meta">v4.2.1 · v69</span>
   <span class="meta">0 B uploaded · local triage</span>
   <nav aria-label="Page"><a href="#how">How it works</a><a href="#trust">Trust</a><a href="#proofs">Proofs</a><a href="#faq">FAQ</a><a href="https://amanvicky.github.io/veridict-app/#pricing">Pricing</a><a href="https://amanvicky.github.io/veridict-app/">Try free check</a></nav>
 </div></header>
@@ -383,19 +401,20 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:22px;color:v
   <div><b>0<i> B</i></b><span>uploaded. Documents and OCR never leave your device.</span></div>
   <div><b>221</b><span>tests run before every release, including false-ready cases.</span></div>
   <div><b>Fail-closed</b><span>unreadable or unproven never becomes READY.</span></div>
-  <div><b>v4.2.0</b><span>cache v68 · rules reviewed 2026-12-31 · seller Aman Elugam (amanvicky).</span></div>
+  <div><b>Local-first</b><span>works offline after the first load · rules reviewed 2026-12-31 · seller Aman Elugam (amanvicky).</span></div>
 </div>
-<p class="boundary">Privacy boundary: local OCR &amp; checks · only licence heartbeats ping <b>gxmlrcowdrmdjloyovlv.supabase.co</b> · triage only — not legal adjudication or forgery forensics</p>
+<p class="boundary">Privacy boundary: local OCR &amp; checks · only licence heartbeats ping <b>the licence server (details in Pricing)</b> · triage only — not legal adjudication or forgery forensics</p>
 </section>
 <section class="section reveal" id="how">
-  <p class="eyebrow">How it works</p><h2>Drop files → live process → Real/Fake → report.</h2>
+  <p class="eyebrow">How it works</p><h2>Drop files → live process → LEGIT / FAKE → report.</h2>
   <div class="grid3">
     <div class="feat"><h3>1 · Drop the pack</h3><p>Passport, visa, I-94, I-797, EAD, Green Card, state ID, resume — classified and read on your device. Every field fills itself from the documents; typing exists only to correct a misread scan, and fields are never guessed.</p></div>
     <div class="feat"><h3>2 · Watch it verify, get Real or Fake</h3><p>Each stage runs live in front of you, then one direct answer: Real, Fake/Wrong, or Not proven yet — every reason in order. Incomplete packs never go ready. A passport number without the copy stays review.</p></div>
     <div class="feat"><h3>3 · Download the Submission Readiness Packet</h3><p>Masked packet: verdict and reasons, missing documents, redaction checklist, checker, vendor, date and SHA-256 hash. The audit log stays with your company; matching hashes prove the packet is unchanged.</p></div>
   </div>
 </section>
-<section class="section" id="trust">
+<details class="card collapse" id="trust"><summary>Do not trust Veridict. Verify it.</summary>
+
   <p class="eyebrow">Trust center</p><h2>Do not trust Veridict. Verify it.</h2>
   <p class="lede">No customer logos, testimonials or invented users — Veridict is new and will not borrow credibility it has not earned.</p>
   <div class="grid3">
@@ -417,8 +436,10 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:22px;color:v
       <p style="color:var(--mut);font-size:13px">Illustrative packet from a fictional sample case.</p>
     </div>
   </div>
-</section>
-<section class="section" id="proofs">
+
+</details>
+<details class="card collapse" id="proofs"><summary>See the proof yourself</summary>
+
   <p class="eyebrow">Proofs</p>
   <h2>See the proof yourself</h2>
   <p class="lede">Four sample packets made by the real tool from made-up cases. No real person or company. Each packet has a hash (a fingerprint). The full fingerprints are in PROOFS.md — check one yourself and compare.</p>
@@ -426,10 +447,10 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:22px;color:v
     <div class="pp-head"><b>Sample packets</b><span>Made-up examples (Illustrative)</span></div>
     <table>
       <tr><td><b>Case</b></td><td><b>Verdict</b></td><td><b>Fingerprint (first 16)</b></td></tr>
-        <tr><td><a href="proofs/clean-report.md">Clean H-1B pack</a></td><td><b>READY</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">a953c92bf7c31c92…</td></tr>
-        <tr><td><a href="proofs/edited-report.md">Edited I-94 (submitted 2028 vs fresh CBP 2026)</a></td><td><b>HOLD</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">4b703cfaf8018666…</td></tr>
-        <tr><td><a href="proofs/green-card-report.md">Green Card basis</a></td><td><b>READY</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">603f4992870a94df…</td></tr>
-        <tr><td><a href="proofs/us-citizen-report.md">US citizen basis</a></td><td><b>READY</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">7f3fdda2c407b0de…</td></tr>
+        <tr><td><a href="proofs/clean-report.md">Clean H-1B pack</a></td><td><b>LEGIT</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">ca25245160d802ce…</td></tr>
+        <tr><td><a href="proofs/edited-report.md">Edited I-94 (submitted 2028 vs fresh CBP 2026)</a></td><td><b>FAKE</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">d5a19da98af9b6d3…</td></tr>
+        <tr><td><a href="proofs/green-card-report.md">Green Card basis</a></td><td><b>LEGIT</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">1e0a2d34920a325a…</td></tr>
+        <tr><td><a href="proofs/us-citizen-report.md">US citizen basis</a></td><td><b>LEGIT</b></td><td style="font-family:ui-monospace,Menlo,monospace;font-size:12px">42da543148b4c12f…</td></tr>
     </table>
     <p class="small">Edited date = HOLD. Missing documents never = READY. The packet text is the real record; pictures from the same samples may show an older design.</p>
   </div>
@@ -438,16 +459,18 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:22px;color:v
     <div class="feat"><span class="tag">Governance</span><h3>30-role review, problems kept open</h3><p>Sequential CEO-to-Chief-of-Staff review recorded with honest blockers: browser OCR limits, no enterprise controls or SLA, counsel review before company-wide use.</p></div>
     <div class="feat"><span class="tag">Hashes</span><h3>File fingerprints</h3><p>Full packet fingerprints are in <a href="PROOFS.md">PROOFS.md</a>. If fingerprints match, the file has not changed since the record was made. That is proof of no change — not a signature.</p></div>
   </div>
-</section>
 
-<section class="section">
+</details>
+<details class="card collapse"><summary>How the conclusion is reached</summary>
+
   <p class="eyebrow">Evidence standard</p><h2>How the conclusion is reached</h2>
   <div class="grid3">
     <div class="feat"><h3>Government evidence decides</h3><p>The conclusion follows the documents plus the official-site evidence recorded with them.</p></div>
     <div class="feat"><h3>Document verification</h3><p>Document verification only. Not Form I-9, E-Verify, a background check, or legal advice.</p></div>
     <div class="feat"><h3>Reading scans</h3><p>Scans are read on this device by a bundled OCR engine (loaded from the app site on first use, then cached offline) — no document is uploaded to read it. Poor scans can still misread, so fields are shown for verification and never guessed.</p></div>
   </div>
-</section>
+
+</details>
 <section class="section faq" id="faq">
   <p class="eyebrow">FAQ</p><h2>Straight answers</h2>
   <details><summary>Do documents upload anywhere?</summary><p>No. Files are read in your browser tab. Nothing is sent, stored or tracked.</p></details>
@@ -461,9 +484,8 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:22px;color:v
   <p>Free, local, nothing uploads. Right, wrong, or insufficient evidence — with every reason.</p>
   <a href="https://amanvicky.github.io/veridict-app/">Try free check</a>
 </div>
-<footer>© 2026 Aman Elugam. All rights reserved · Veridict v4.2.0 · Rules reviewed 2026-12-31 · Support: elugam.labs@gmail.com<span class="fineprint">Signed licence keys are emailed back usually within 24 hours on working days. Premium purchases: 7-day refund window from payment, subject to applicable law. Terms apply.</span></footer>
 
-<footer>© 2026 Aman Elugam. All rights reserved · Veridict v4.2.0 · Rules reviewed 2026-12-31 · Support: elugam.labs@gmail.com<span class="fineprint">Signed licence keys are emailed back usually within 24 hours on working days. Premium purchases: 7-day refund window from payment, subject to applicable law. Terms apply.</span></footer>
+<footer>© 2026–2027 Aman Elugam. All rights reserved · Veridict v4.2.1 · Rules reviewed 2026-12-31 · Support: elugam.labs@gmail.com<span class="fineprint">Signed licence keys are emailed back usually within 24 hours on working days. Premium purchases: 7-day refund window from payment, subject to applicable law. Terms apply.</span></footer>
 </main>
 </body>
 </html>
