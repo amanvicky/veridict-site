@@ -9,10 +9,10 @@ testimonial is shown, and none is claimed anywhere in Veridict.
 
 | Case | Verdict | File | SHA-256 of file |
 |---|---|---|---|
-| Clean H-1B pack | READY | `evidence/clean-report.md` | `040946552bef4abbdc0fd6d708d417648e146925deda75e8cf6d793a52480dbd` |
-| Edited I-94 (submitted 2028 vs fresh CBP 2026) | HOLD | `evidence/edited-report.md` | `6a08f83210bb2d7e3e229ce26b6e2ab77c4757c5f0010c83686efc31d420b11c` |
-| Green Card basis | READY | `evidence/green-card-report.md` | `d98e69c045fd2c4c8dc399705e011193d07ea228940281557001f0b52446bf47` |
-| US citizen basis | READY | `evidence/us-citizen-report.md` | `1d9cbb95968beed55d9153ab8f9fd3865a1742a9eb5a05cc327976492fbb6824` |
+| Clean H-1B pack | READY | `evidence/clean-report.md` | `ee2c8a0087098dda4c29f81e47ad7b715bad3857176eaf5eb7c60a07c6d42727` |
+| Edited I-94 (submitted 2028 vs fresh CBP 2026) | HOLD | `evidence/edited-report.md` | `b2400395f2a83d98e37bec424b0b70730cf5c24536b3a9c7194b26ae6fe46df6` |
+| Green Card basis | READY | `evidence/green-card-report.md` | `d396de7d3cebc4c6d21e90499df023e243880c75f9b6408b292195e4cc27b66f` |
+| US citizen basis | READY | `evidence/us-citizen-report.md` | `16d1c6b42280906b5b016135f76af52872bc7723a628bd287b6499fef2126005` |
 
 Check a copy yourself (hash = file fingerprint): `sha256sum evidence/clean-report.md` and compare
 with the hash above. The packets show the exact format a client receives:
