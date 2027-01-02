@@ -1,7 +1,7 @@
 # Veridict
 
 Public landing page for Veridict — a candidate document check for US
-staffing recruiters (work visa, Green Card, US citizen packs; one
+staffing recruiters (work visa, Green Card, US citizen documents; one
 ready / review / hold verdict before client submission).
 
 This repository is the landing page only. It has no product code, no
