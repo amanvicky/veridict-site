@@ -10,7 +10,7 @@ Basis: us-citizen
 Work authorization: US citizen — authorized to work for any employer; citizenship does not expire
 Checked by: — · Vendor: — · Checked at: 2026-12-31
 Free check — no license
-Veridict v4.2.2 · Rules reviewed 2026-12-31
+Veridict v4.2.3 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Missing · USCIS case status = Missing · CEAC visa status = Missing
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
@@ -131,4 +131,4 @@ Trust-nobody verification: documents are assumed possibly fake or unauthorized u
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
 Packet SHA-256: 42da543148b4c12fcf8b693795c653eadf5a9698ad79bfe22f3c3a84367e5749
-Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.2.2 and cache veridict-v69-4.2.1. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
+Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.2.3 and cache veridict-v69-4.2.1. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
