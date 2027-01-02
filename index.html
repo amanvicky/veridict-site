@@ -6,19 +6,19 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="copyright" content="Copyright (c) 2026 Aman Elugam. All rights reserved.">
-<title>Veridict — know if the pack is real before the client asks</title>
-<link rel="icon" href="favicon.svg?v=4.2.4" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png?v=4.2.4" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=4.2.4">
+<title>Veridict — Catch edited I-94s &amp; fake candidate packs before client submission | US IT staffing</title>
+<link rel="icon" href="favicon.svg?v=4.3.0" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png?v=4.3.0" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=4.3.0">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Veridict">
-<meta property="og:title" content="Veridict — know if the pack is real before the client asks">
+<meta property="og:title" content="Veridict — catch it before you submit">
 <meta property="og:image" content="https://amanvicky.github.io/veridict-site/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://amanvicky.github.io/veridict-site/og.png">
-<meta name="description" content="Candidate document check for US staffing: drop the pack, watch it verify locally, get LEGIT, FAKE or GOV CHECK PENDING with every reason. Nothing uploads. Illustrative case: submitted I-94 said 2028, fresh CBP record said 2026.">
+<meta name="description" content="For US IT staffing recruiters: Veridict cross-checks passport, visa, I-94, I-797 and EAD against the fresh government record in your browser — LEGIT, FAKE or GOV CHECK PENDING, with reasons. Nothing uploads. First 5 checks free.">
 <style>
-/* Veridict design system v4.2.4 — instrument ledger. One accent, hairlines, tabular telemetry. */
+/* Veridict design system v4.3.0 — instrument ledger. One accent, hairlines, tabular telemetry. */
 :root{
  --bg:#F6F7F9;--surface:#fff;--ink:#0e1620;--mut:#5b6774;--faint:#8a95a1;
  --line:#e1e6ec;--line2:#cdd5de;--accent:#0b6e63;--accent2:#084f47;--gold:#9a7b14;
@@ -358,7 +358,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:22px;color:v
 .trust-line span{border:1px solid var(--line2);border-radius:99px;padding:4px 12px}
 .trust-line b{color:var(--accent2)}
 
-/* v4.2.4 elevation: job flow dominant, calmer type, touch + focus */
+/* v4.3.0 elevation: job flow dominant, calmer type, touch + focus */
 .skip-link{position:absolute;left:-9999px;top:0;background:inherit;color:var(--bg);padding:10px 16px;z-index:200;border-radius:0 0 10px 0}
 .skip-link:focus{left:0}
 button,.btn,.btn-link,summary{min-height:44px}
@@ -375,21 +375,33 @@ details.collapse[open]>summary::after{content:" \2212"}
 .hero .sub{max-width:62ch}
 .card{scroll-margin-top:96px}
 @media(max-width:640px){.card{scroll-margin-top:132px}.binary-badge{font-size:32px}}
+
+/* v4.3.0 marketing: pain, before/after, comparison, use cases */
+.qualifier{font-size:14px;color:var(--mut);margin:14px 0 0}.qualifier b{color:var(--ink)}
+.mkt{margin:64px 0 0}.mkt h2{font-size:29px;letter-spacing:-.02em}
+.compare{border-top:2px solid var(--ink);margin-top:8px}
+.compare .crow{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.compare .crow b{font-weight:680}.compare .old{color:var(--mut)}.compare .new{color:var(--ink)}
+.compare .chead{font-family:var(--mono);font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}
+@media(max-width:640px){.compare .crow{grid-template-columns:1fr;gap:4px}}
+.scenario .when{font-family:var(--mono);font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--hold)}
+.cta-repeat{margin:28px 0 0;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.cta-repeat .small{color:var(--mut)}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="topbar-in">
-  <span class="brand"><img class="brand-mark" src="logo.svg?v=4.2.4" alt="" width="32" height="32"><span class="wordmark">VERIDICT<i>.</i></span></span>
-  <span class="meta">v4.2.4 · v72</span>
+  <span class="brand"><img class="brand-mark" src="logo.svg?v=4.3.0" alt="" width="32" height="32"><span class="wordmark">VERIDICT<i>.</i></span></span>
+  <span class="meta">v4.3.0 · v73</span>
   <span class="meta">0 B uploaded · local triage</span>
   <nav aria-label="Page"><a href="#how">How it works</a><a href="#trust">Trust</a><a href="#proofs">Proofs</a><a href="#faq">FAQ</a><a href="https://amanvicky.github.io/veridict-app/">Try free check</a></nav>
 </div></header>
 <main class="wrap">
 <section class="hero"><div class="hero-grid">
   <div>
-    <p class="kicker">Candidate document triage · US staffing</p>
-    <h1>Know if the pack is <em>real</em> before the client asks.</h1>
-    <p class="sub">Drop files. Watch it verify. Veridict reads a candidate's passport, visa, I-94, I-797 or EAD <b>entirely inside your browser tab</b>, cross-checks every field against every other document and the fresh government record, and answers <b>ready, review, or hold</b> — with a masked Submission Readiness Packet for the client file. Nothing uploads.</p>
+    <p class="kicker">For US IT staffing recruiters &amp; desk leads</p>
+    <h1>One edited I-94 can cost you the client. Catch it <em>before</em> you submit.</h1>
+    <p class="sub">Drop files. Watch it verify. Drop the candidate pack — passport, visa, I-94, I-797, EAD. Veridict reads it <b>entirely inside your browser tab</b>, cross-checks every field against every other document and the fresh government record, and answers <b>LEGIT, FAKE, or GOV CHECK PENDING</b> with a masked Submission Readiness Packet for the client file. Nothing uploads.</p>
     <div class="cta-row"><a class="btn" href="https://amanvicky.github.io/veridict-app/">Try free check</a><a class="btn ghostb" href="#proofs">See the proof first</a></div>
     <div class="trust-line"><span><b>Nothing uploads</b> — read on your device</span><span><b>No account</b></span><span><b>First 5 checks free</b> · full verification · no card</span><span>Work visa · Green Card · US citizen</span></div>
   </div>
@@ -410,6 +422,41 @@ details.collapse[open]>summary::after{content:" \2212"}
 </div>
 <p class="boundary">Privacy boundary: local OCR &amp; checks · only licence heartbeats ping <b>the licence server</b> · triage only — not legal adjudication or forgery forensics</p>
 </section>
+
+<section class="mkt" id="pain">
+  <p class="eyebrow">The cost of finding out late</p>
+  <h2>The client should never be the first to spot it.</h2>
+  <p class="lede">A bad pack rarely fails loudly. It fails after submission — in a client rejection, a lost slot, and a candidate sitting on bench while you explain. These are the three ways it usually happens.</p>
+  <div class="grid3">
+    <div class="feat scenario"><span class="when">Scenario 1 · Edited date</span><h3>The I-94 says 2028. CBP says 2026.</h3><p>The submitted copy looks clean. Only the fresh government record shows the admit-until was moved. Veridict diffs submitted vs fresh and calls it <b>FAKE</b> before the client ever sees it.</p></div>
+    <div class="feat scenario"><span class="when">Scenario 2 · Wrong petitioner</span><h3>H-1B approved — for a different employer.</h3><p>The I-797 is real, the visa is real, and neither covers your submission. Veridict checks petitioner and class logic against the basis, not just whether documents exist.</p></div>
+    <div class="feat scenario"><span class="when">Scenario 3 · Missing copy</span><h3>A passport number, no passport.</h3><p>Everything else lines up, so the pack goes out — and comes back. A number without the copy stays <b>review</b> here, with the exact document that closes the gap named.</p></div>
+  </div>
+  <div class="cta-repeat"><a class="btn" href="https://amanvicky.github.io/veridict-app/">Try free check — first 5 free</a><span class="small">First 5 candidate checks free in full · no account · nothing uploads</span></div>
+</section>
+<section class="mkt" id="before-after">
+  <p class="eyebrow">Before / after</p>
+  <h2>Tab-switching is not verification.</h2>
+  <div class="compare" role="table" aria-label="Manual checking compared with Veridict">
+    <div class="crow chead"><span>Step</span><span>Manual way</span><span>With Veridict</span></div>
+    <div class="crow"><b>Reading the pack</b><span class="old">Open each PDF, eyeball names and dates across tabs</span><span class="new">Drop the pack once — every field read and cross-checked on this device</span></div>
+    <div class="crow"><b>Government record</b><span class="old">Re-type name, DOB and passport number into CBP / USCIS / CEAC</span><span class="new">Extracted-ID tray copies each value in form order; you solve the CAPTCHA, paste the result back</span></div>
+    <div class="crow"><b>Spotting edits</b><span class="old">A clean-looking PDF passes because it looks clean</span><span class="new">Editor traces, barcode-vs-print and submitted-vs-fresh diffs flagged with reasons</span></div>
+    <div class="crow"><b>When unsure</b><span class="old">Judgement call under submission pressure</span><span class="new">Fail-closed: unproven stays GOV CHECK PENDING, never dressed up as LEGIT</span></div>
+    <div class="crow"><b>Proof for the client</b><span class="old">“We checked” — nothing to show</span><span class="new">Masked packet with verdict, reasons and a SHA-256 hash matching your audit log</span></div>
+  </div>
+</section>
+<section class="mkt" id="who">
+  <p class="eyebrow">Who uses it</p>
+  <h2>Built for the desk, not the demo.</h2>
+  <div class="grid3">
+    <div class="feat"><span class="tag">Recruiter</span><h3>Before you hit submit</h3><p>One pack, one answer — LEGIT, FAKE, or GOV CHECK PENDING — while the candidate is still yours to fix, not the client's to reject.</p></div>
+    <div class="feat"><span class="tag">Desk lead</span><h3>Same bar for every recruiter</h3><p>Fixed rules, same evidence standard on every pack, and a packet hash per check. No more “looked fine to me” varying by who was busy.</p></div>
+    <div class="feat"><span class="tag">Compliance</span><h3>Evidence without the exposure</h3><p>Documents never upload and are never stored. The masked packet and audit hash give you a record to keep without keeping candidate files.</p></div>
+  </div>
+  <div class="cta-repeat"><a class="btn" href="https://amanvicky.github.io/veridict-app/">Try free check — first 5 free</a><span class="small">Run the synthetic sample first — fictional person, zero real data, never uses a free check</span></div>
+</section>
+
 <section class="section reveal" id="how">
   <p class="eyebrow">How it works</p><h2>Drop files → live process → LEGIT / FAKE → report.</h2>
   <div class="grid3">
@@ -483,6 +530,11 @@ details.collapse[open]>summary::after{content:" \2212"}
   <details><summary>Candidate gave a passport number, no copy. Ready?</summary><p>No — review. A number alone cannot verify name, birth date or expiry.</p></details>
   <details><summary>Green Card and US citizen candidates?</summary><p>Different rules, no visa/I-94 demands. An expired 10-year Green Card or citizen passport is review for evidence strength, not a work-authorization hold.</p></details>
   <details><summary>What happens after the free checks?</summary><p>Your first 5 candidate checks are free in full, no account needed — the complete verification and report, not a demo. After that, verification pauses until premium is activated: unlimited checks plus PDF packet, audit log, expiry watchlist, print, batch queue, saved history, expiry alerts and exports.</p></details>
+
+  <details><summary>We already eyeball every pack. Why change?</summary><p>Eyeballing catches missing pages. It does not catch an edited admit-until, a barcode that disagrees with the printed fields, or an H-1B that covers a different petitioner — those need the fresh government record and field-by-field comparison. Veridict does that part; your judgement still makes the submission call.</p></details>
+  <details><summary>Will this slow my submissions down?</summary><p>The check runs while you watch each stage. The only manual step is the government-site CAPTCHA, which no honest tool should bypass. Catching one bad pack before submission is faster than re-working a client rejection.</p></details>
+  <details><summary>What if Veridict is wrong about a good candidate?</summary><p>Flags are review, not a finding about the person. Unreadable or unproven never becomes LEGIT, and a flag alone never becomes FAKE — FAKE needs a material contradiction, shown with the exact diff so you can re-check it yourself.</p></details>
+  <details><summary>Can I try it without real candidate documents?</summary><p>Yes. The synthetic sample packs use a fictional person and show a clean LEGIT, an edited-I-94 FAKE, and a GOV CHECK PENDING — without using any of your free checks.</p></details>
 </section>
 <div class="final-cta">
   <h2>Check the pack before the client does.</h2>
@@ -490,7 +542,7 @@ details.collapse[open]>summary::after{content:" \2212"}
   <a href="https://amanvicky.github.io/veridict-app/">Try free check</a>
 </div>
 
-<footer>© 2026–2027 Aman Elugam. All rights reserved · Veridict v4.2.4 · Rules reviewed 2026-12-31 · Support: elugam.labs@gmail.com</footer>
+<footer>© 2026–2027 Aman Elugam. All rights reserved · Veridict v4.3.0 · Rules reviewed 2026-12-31 · Support: elugam.labs@gmail.com</footer>
 </main>
 </body>
 </html>
