@@ -9,7 +9,7 @@ Candidate: Anna Maria Eriksson
 Basis: work-visa · H1B
 Work authorization: Employer-specific status — authorized only for the petitioner/employer on the approval, until the admit-until / petition date
 Checked by: — · Vendor: — · Checked at: 2026-12-31
-Veridict v4.1.3 · Rules reviewed 2026-12-31
+Veridict v4.1.4 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Fresh Import (CBP/CEAC) · USCIS case status = Fresh Import (CBP/CEAC) · CEAC visa status = Fresh Import (CBP/CEAC)
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.

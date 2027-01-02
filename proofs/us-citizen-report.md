@@ -9,7 +9,7 @@ Candidate: Jane Smith
 Basis: us-citizen
 Work authorization: US citizen — authorized to work for any employer; citizenship does not expire
 Checked by: — · Vendor: — · Checked at: 2026-12-31
-Veridict v4.1.3 · Rules reviewed 2026-12-31
+Veridict v4.1.4 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Missing · USCIS case status = Missing · CEAC visa status = Missing
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
