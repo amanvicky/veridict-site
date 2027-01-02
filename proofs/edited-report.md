@@ -10,7 +10,8 @@ Candidate: Ravi Kumar
 Basis: work-visa · H1B
 Work authorization: Employer-specific status — authorized only for the petitioner/employer on the approval, until the admit-until / petition date
 Checked by: — · Vendor: — · Checked at: 2026-12-31
-Veridict v4.1.5 · Rules reviewed 2026-12-31
+Free check — no license
+Veridict v4.1.6 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Fresh Import (CBP/CEAC) · USCIS case status = Missing · CEAC visa status = Missing
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
@@ -180,5 +181,5 @@ Unconfirmed:
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: 5192aea7ffa254323d719443bb70b68d2b79f56bd8b5f555281ebde331ae6ac8
-Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, app v4.1.5 and cache veridict-v61-4.1.5. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
+Packet SHA-256: 522ae6539846ce3ad4c5342d2a087e0b0b636057c7db250085a82feda4dff5a2
+Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.1.6 and cache veridict-v62-4.1.6. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.

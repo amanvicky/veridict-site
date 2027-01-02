@@ -9,7 +9,8 @@ Candidate: Jane Smith
 Basis: us-citizen
 Work authorization: US citizen — authorized to work for any employer; citizenship does not expire
 Checked by: — · Vendor: — · Checked at: 2026-12-31
-Veridict v4.1.5 · Rules reviewed 2026-12-31
+Free check — no license
+Veridict v4.1.6 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Missing · USCIS case status = Missing · CEAC visa status = Missing
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
@@ -129,5 +130,5 @@ Unconfirmed:
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: eafecc82d01e32c241463aac64f1fe9306b5a1b16e0daaca18a9bfe34728ff32
-Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, app v4.1.5 and cache veridict-v61-4.1.5. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
+Packet SHA-256: 5a62f38cdfab48778e9cb8ea2797d3684b3a22572eb92c5c78511adbee82da8c
+Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.1.6 and cache veridict-v62-4.1.6. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
