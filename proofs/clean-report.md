@@ -10,7 +10,7 @@ Basis: work-visa · H1B
 Work authorization: Employer-specific status — authorized only for the petitioner/employer on the approval, until the admit-until / petition date
 Checked by: — · Vendor: — · Checked at: 2026-12-31
 Free check — no license
-Veridict v4.1.6 · Rules reviewed 2026-12-31
+Veridict v4.1.7 · Rules reviewed 2026-12-31
 Recruiter attestation: documents were received for verification.
 Government evidence sources: CBP I-94 fresh record = Fresh Import (CBP/CEAC) · USCIS case status = Fresh Import (CBP/CEAC) · CEAC visa status = Fresh Import (CBP/CEAC)
 Recruiter All-Green sign-off: not recorded. Automated verdict stands alone.
@@ -166,5 +166,5 @@ Unconfirmed:
 Trust-nobody verification: documents are assumed possibly fake or unauthorized until independent traces agree.
 Local document checks plus official-source copies in the pack. Not a government determination, not Form I-9, not E-Verify, not legal advice. Documents were not uploaded by Veridict.
 
-Packet SHA-256: 3bef08074a74723b186ec2919f8a54d121be10effd3ba64d1a0bd40c6f8a952e
-Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.1.6 and cache veridict-v62-4.1.6. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
+Packet SHA-256: 6db62eebec48e06c211b20559acaa4ea42c5e0698ccf638ef34928afac1f8d04
+Recorded by: — (—), 2026-12-31. Hash is over the canonical packet (whitespace/date/name-order normalised) bound to government source tags, sign-off, license stamp, app v4.1.7 and cache veridict-v63-4.1.7. This hash is an integrity check, not a cryptographic signature. Compare this hash with the audit log copy; any edit after generation changes it.
